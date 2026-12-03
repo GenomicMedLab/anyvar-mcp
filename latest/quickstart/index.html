@@ -16,7 +16,7 @@
         <link rel="prev" href="./..">
       
       
-        <link rel="next" href="../dependencies/">
+        <link rel="next" href="../anyvar-service-setup/">
       
       
         
@@ -356,21 +356,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#install-the-mcp-server" class="md-nav__link">
+  <a href="#choose-a-setup-route" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Install the MCP server
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#connect-your-ai-agent" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Connect your AI agent
+        Choose a setup route
       </span>
     </span>
   </a>
@@ -474,15 +463,61 @@
   
   
   
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Setup
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Setup
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
     <li class="md-nav__item">
-      <a href="../dependencies/" class="md-nav__link">
+      <a href="../anyvar-service-setup/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-  Dependencies
+  AnyVar service
 
     
   </span>
@@ -490,6 +525,69 @@
   
 
       </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../python-setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Python
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../docker/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Docker
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
     </li>
   
 
@@ -508,33 +606,7 @@
   <span class="md-ellipsis">
     
   
-  Configuration
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../connect/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-  Connect your AI agent
+  Configuration reference
 
     
   </span>
@@ -635,21 +707,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#install-the-mcp-server" class="md-nav__link">
+  <a href="#choose-a-setup-route" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Install the MCP server
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#connect-your-ai-agent" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Connect your AI agent
+        Choose a setup route
       </span>
     </span>
   </a>
@@ -766,17 +827,22 @@ Your AI agent starts the MCP server when it connects.</p>
 <p><img alt="AnyVar MCP live demo" src="../assets/gif/anyvar-mcp-live-demo.gif" /></p>
 <p><em>Codex CLI using GPT-6-Luna at low reasoning effort</em></p>
 <h2 id="prepare-anyvar">Prepare AnyVar<a class="headerlink" href="#prepare-anyvar" title="Permanent link">&para;</a></h2>
-<p>Start the <a href="../dependencies/#start-the-anyvar-http-api">AnyVar HTTP API</a> and keep it
-running while you use the MCP tools. Note its base URL for the connection settings below.</p>
-<h2 id="install-the-mcp-server">Install the MCP server<a class="headerlink" href="#install-the-mcp-server" title="Permanent link">&para;</a></h2>
-<p>In a terminal, install from <a href="https://pypi.org/project/anyvar_mcp/">PyPI</a>:</p>
-<div class="language-shell highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>python3<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>anyvar_mcp
-</span></code></pre></div>
-<h2 id="connect-your-ai-agent">Connect your AI agent<a class="headerlink" href="#connect-your-ai-agent" title="Permanent link">&para;</a></h2>
-<p>Follow <a href="../connect/">Connect your AI agent</a> to configure your agent and verify
-the connection, with <code>ANYVAR_API_URL</code> set to your
-AnyVar service's base URL. Enable <code>ANYVAR_ENABLE_REGISTRATION=true</code> to run the
-registration example below. See <a href="../configuration/">Configuration</a> for all settings.</p>
+<p>The MCP server needs a running AnyVar HTTP API. If you already have one,
+keep it running and note its base URL. Otherwise, follow
+<a href="../anyvar-service-setup/#start-the-anyvar-http-api">AnyVar service setup</a> first.</p>
+<h2 id="choose-a-setup-route">Choose a setup route<a class="headerlink" href="#choose-a-setup-route" title="Permanent link">&para;</a></h2>
+<p>Choose how to run the MCP server:</p>
+<ul>
+<li><a href="../python-setup/">Python setup</a>: Install with pip and run directly on your computer.</li>
+<li><a href="../docker/">Docker setup</a>: Run in a container with its dependencies bundled.</li>
+</ul>
+<p>Both options provide the same tools.</p>
+<p>Each guide covers installation and agent connection for Claude Desktop and
+Codex CLI. Complete the connection check in your chosen guide, then return here
+to try the tools. Set <code>ANYVAR_API_URL</code> to your AnyVar service's base URL and
+enable <code>ANYVAR_ENABLE_REGISTRATION=true</code> to run the registration example below.</p>
+<p><a href="../configuration/">Configuration reference</a> lists optional overrides and defaults
+for both methods.</p>
 <h2 id="use-the-tools-with-your-ai-agent">Use the tools with your AI agent<a class="headerlink" href="#use-the-tools-with-your-ai-agent" title="Permanent link">&para;</a></h2>
 <p>Send the prompts below to your connected AI agent to explore the tools,
 register a variant, retrieve its mappings, and search a genomic region. Follow
@@ -784,7 +850,7 @@ the examples in the same conversation so the agent can refer to earlier
 results. Each example describes what to expect; the agent's wording may vary.</p>
 <h3 id="see-what-tools-are-available">See what tools are available<a class="headerlink" href="#see-what-tools-are-available" title="Permanent link">&para;</a></h3>
 <blockquote>
-<p>What tools are available through the AnyVar MCP server?</p>
+<p>What tools are available for AnyVar?</p>
 </blockquote>
 <p>The response should list the available tools with a brief description of each.</p>
 <h3 id="check-supported-nomenclatures-and-identifiers">Check supported nomenclatures and identifiers<a class="headerlink" href="#check-supported-nomenclatures-and-identifiers" title="Permanent link">&para;</a></h3>
@@ -796,7 +862,7 @@ expressions, VRS identifiers, and genomic region inputs.</p>
 <h3 id="register-a-variant">Register a variant<a class="headerlink" href="#register-a-variant" title="Permanent link">&para;</a></h3>
 <p>Send this request in the chat or Codex prompt:</p>
 <blockquote>
-<p>Use the AnyVar MCP to register <code>NC_000010.11:g.87894077C&gt;T</code> and tell me about the response.</p>
+<p>Register <code>NC_000010.11:g.87894077C&gt;T</code> and tell me about the response.</p>
 </blockquote>
 <div class="admonition important">
 <p class="admonition-title">Registration writes to AnyVar</p>

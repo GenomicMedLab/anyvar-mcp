@@ -4,16 +4,19 @@
         <loc>https://genomicmedlab.github.io/anyvar-mcp/latest/</loc>
       </url>
       <url>
-        <loc>https://genomicmedlab.github.io/anyvar-mcp/latest/configuration/</loc>
+        <loc>https://genomicmedlab.github.io/anyvar-mcp/latest/anyvar-service-setup/</loc>
       </url>
       <url>
-        <loc>https://genomicmedlab.github.io/anyvar-mcp/latest/connect/</loc>
+        <loc>https://genomicmedlab.github.io/anyvar-mcp/latest/configuration/</loc>
       </url>
       <url>
         <loc>https://genomicmedlab.github.io/anyvar-mcp/latest/contributing/</loc>
       </url>
       <url>
-        <loc>https://genomicmedlab.github.io/anyvar-mcp/latest/dependencies/</loc>
+        <loc>https://genomicmedlab.github.io/anyvar-mcp/latest/docker/</loc>
+      </url>
+      <url>
+        <loc>https://genomicmedlab.github.io/anyvar-mcp/latest/python-setup/</loc>
       </url>
       <url>
         <loc>https://genomicmedlab.github.io/anyvar-mcp/latest/quickstart/</loc>

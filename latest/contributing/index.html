@@ -13,7 +13,7 @@
         <link rel="canonical" href="https://genomicmedlab.github.io/anyvar-mcp/latest/contributing/">
       
       
-        <link rel="prev" href="../connect/">
+        <link rel="prev" href="../configuration/">
       
       
       
@@ -298,15 +298,61 @@
   
   
   
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Setup
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Setup
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
     <li class="md-nav__item">
-      <a href="../dependencies/" class="md-nav__link">
+      <a href="../anyvar-service-setup/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-  Dependencies
+  AnyVar service
 
     
   </span>
@@ -314,6 +360,69 @@
   
 
       </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../python-setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Python
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../docker/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Docker
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
     </li>
   
 
@@ -332,33 +441,7 @@
   <span class="md-ellipsis">
     
   
-  Configuration
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../connect/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-  Connect your AI agent
+  Configuration reference
 
     
   </span>
@@ -447,6 +530,18 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#python-development" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Python development
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Python development">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#set-up-a-virtual-environment" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -456,8 +551,8 @@
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#install-the-development-dependencies" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -467,8 +562,8 @@
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#install-the-pre-commit-hooks" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -478,8 +573,8 @@
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#style-checks" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -489,8 +584,8 @@
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#tests" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -498,6 +593,139 @@
       </span>
     </span>
   </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#docker-development" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Docker development
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Docker development">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#test-the-image" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Test the image
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#develop-with-direct-docker" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Develop with direct Docker
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Develop with direct Docker">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#codex-cli" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Codex CLI
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#claude-desktop" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Claude Desktop
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#try-source-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Try source changes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#develop-with-mcp-toolkit" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Develop with MCP Toolkit
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Develop with MCP Toolkit">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#codex-cli_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Codex CLI
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#claude-desktop_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Claude Desktop
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#try-source-changes_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Try source changes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -517,6 +745,17 @@
     <span class="md-ellipsis">
       <span class="md-typeset">
         Open a pull request
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#container-release-publishing" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Container release publishing
       </span>
     </span>
   </a>
@@ -583,6 +822,18 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#python-development" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Python development
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Python development">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#set-up-a-virtual-environment" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -592,8 +843,8 @@
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#install-the-development-dependencies" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -603,8 +854,8 @@
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#install-the-pre-commit-hooks" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -614,8 +865,8 @@
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#style-checks" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -625,8 +876,8 @@
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#tests" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -634,6 +885,139 @@
       </span>
     </span>
   </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#docker-development" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Docker development
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Docker development">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#test-the-image" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Test the image
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#develop-with-direct-docker" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Develop with direct Docker
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Develop with direct Docker">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#codex-cli" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Codex CLI
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#claude-desktop" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Claude Desktop
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#try-source-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Try source changes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#develop-with-mcp-toolkit" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Develop with MCP Toolkit
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Develop with MCP Toolkit">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#codex-cli_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Codex CLI
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#claude-desktop_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Claude Desktop
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#try-source-changes_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Try source changes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -653,6 +1037,17 @@
     <span class="md-ellipsis">
       <span class="md-typeset">
         Open a pull request
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#container-release-publishing" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Container release publishing
       </span>
     </span>
   </a>
@@ -680,8 +1075,7 @@
 
 
 <h1 id="contributing">Contributing<a class="headerlink" href="#contributing" title="Permanent link">&para;</a></h1>
-<p>This page explains how to set up the project for development, run tests, and
-update the documentation.</p>
+<p>To use a published image, follow <a href="../docker/">Docker setup</a>.</p>
 <h2 id="prerequisites">Prerequisites<a class="headerlink" href="#prerequisites" title="Permanent link">&para;</a></h2>
 <p>You will need:</p>
 <ul>
@@ -689,7 +1083,8 @@ update the documentation.</p>
 <li>Git</li>
 <li>A terminal or command prompt</li>
 </ul>
-<h2 id="set-up-a-virtual-environment">Set up a virtual environment<a class="headerlink" href="#set-up-a-virtual-environment" title="Permanent link">&para;</a></h2>
+<h2 id="python-development">Python development<a class="headerlink" href="#python-development" title="Permanent link">&para;</a></h2>
+<h3 id="set-up-a-virtual-environment">Set up a virtual environment<a class="headerlink" href="#set-up-a-virtual-environment" title="Permanent link">&para;</a></h3>
 <p>If you are not a repository maintainer, first <a href="https://github.com/genomicmedlab/anyvar-mcp/fork">fork the repository on
 GitHub</a>. Then clone your fork
 (or the main repository if you have access), enter its directory, and create a
@@ -701,33 +1096,118 @@ repository.</p>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>python3<span class="w"> </span>-m<span class="w"> </span>venv<span class="w"> </span>.venv
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="nb">source</span><span class="w"> </span>.venv/bin/activate
 </span></code></pre></div>
-<h2 id="install-the-development-dependencies">Install the development dependencies<a class="headerlink" href="#install-the-development-dependencies" title="Permanent link">&para;</a></h2>
+<h3 id="install-the-development-dependencies">Install the development dependencies<a class="headerlink" href="#install-the-development-dependencies" title="Permanent link">&para;</a></h3>
 <p>Install the package in editable mode with development, test, and documentation
 dependencies. Editable mode makes changes in <code>src/</code> available without reinstalling:</p>
 <div class="language-shell highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>python3<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>-e<span class="w"> </span><span class="s1">'.[dev,tests,docs]'</span>
 </span></code></pre></div>
-<h2 id="install-the-pre-commit-hooks">Install the pre-commit hooks<a class="headerlink" href="#install-the-pre-commit-hooks" title="Permanent link">&para;</a></h2>
+<h3 id="install-the-pre-commit-hooks">Install the pre-commit hooks<a class="headerlink" href="#install-the-pre-commit-hooks" title="Permanent link">&para;</a></h3>
 <p>Install the hooks after installing the development dependencies:</p>
 <div class="language-shell highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>prek<span class="w"> </span>install
 </span></code></pre></div>
-<h2 id="style-checks">Style checks<a class="headerlink" href="#style-checks" title="Permanent link">&para;</a></h2>
+<h3 id="style-checks">Style checks<a class="headerlink" href="#style-checks" title="Permanent link">&para;</a></h3>
 <p>Check style with <code>ruff</code>:</p>
 <div class="language-shell highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>python3<span class="w"> </span>-m<span class="w"> </span>ruff<span class="w"> </span>check<span class="w"> </span>--fix<span class="w"> </span>.
 </span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>python3<span class="w"> </span>-m<span class="w"> </span>ruff<span class="w"> </span>format<span class="w"> </span>.
 </span></code></pre></div>
-<h2 id="tests">Tests<a class="headerlink" href="#tests" title="Permanent link">&para;</a></h2>
+<h3 id="tests">Tests<a class="headerlink" href="#tests" title="Permanent link">&para;</a></h3>
 <p>Run unit and integration tests:</p>
 <div class="language-shell highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>python3<span class="w"> </span>-m<span class="w"> </span>pytest
 </span></code></pre></div>
 <p>Mark tests that require a running AnyVar service or external resources
 with <code>@pytest.mark.live</code>.</p>
+<h2 id="docker-development">Docker development<a class="headerlink" href="#docker-development" title="Permanent link">&para;</a></h2>
+<p>Install and start Docker, then build from the repository root:</p>
+<div class="language-shell highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>docker<span class="w"> </span>build<span class="w"> </span>--pull<span class="w"> </span>--tag<span class="w"> </span>anyvar-mcp:local<span class="w"> </span>.
+</span></code></pre></div>
+<h3 id="test-the-image">Test the image<a class="headerlink" href="#test-the-image" title="Permanent link">&para;</a></h3>
+<p>With the test dependencies installed in your development environment:</p>
+<div class="language-shell highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="nv">ANYVAR_MCP_TEST_IMAGE</span><span class="o">=</span>anyvar-mcp:local<span class="w"> </span>python3<span class="w"> </span>-m<span class="w"> </span>pytest<span class="w"> </span>tests/integration/test_docker.py<span class="w"> </span>--no-cov
+</span></code></pre></div>
+<h3 id="develop-with-direct-docker">Develop with direct Docker<a class="headerlink" href="#develop-with-direct-docker" title="Permanent link">&para;</a></h3>
+<p>Run the local image with your AnyVar API URL. This example uses AnyVar running on
+your Docker Desktop host:</p>
+<div class="language-shell highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>docker<span class="w"> </span>run<span class="w"> </span>--rm<span class="w"> </span>-i<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="w">  </span>-e<span class="w"> </span><span class="nv">ANYVAR_API_URL</span><span class="o">=</span>http://host.docker.internal:8000<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="w">  </span>anyvar-mcp:local
+</span></code></pre></div>
+<div class="admonition note">
+<p class="admonition-title">Linux Docker Engine</p>
+<p>If AnyVar runs on your Linux host, add <code>--add-host</code> so the container can reach
+it at <code>host.docker.internal</code>:</p>
+<div class="language-shell highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>docker<span class="w"> </span>run<span class="w"> </span>--rm<span class="w"> </span>-i<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="w">  </span>--add-host<span class="o">=</span>host.docker.internal:host-gateway<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="w">  </span>-e<span class="w"> </span><span class="nv">ANYVAR_API_URL</span><span class="o">=</span>http://host.docker.internal:8000<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="w">  </span>anyvar-mcp:local
+</span></code></pre></div>
+</div>
+<h4 id="codex-cli">Codex CLI<a class="headerlink" href="#codex-cli" title="Permanent link">&para;</a></h4>
+<div class="language-shell highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>codex<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>anyvar-mcp-docker-dev<span class="w"> </span>--<span class="w"> </span>docker<span class="w"> </span>run<span class="w"> </span>--rm<span class="w"> </span>-i<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="w">  </span>-e<span class="w"> </span><span class="nv">ANYVAR_API_URL</span><span class="o">=</span>http://host.docker.internal:8000<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-9-3"><a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a><span class="w">  </span>anyvar-mcp:local
+</span></code></pre></div>
+<h4 id="claude-desktop">Claude Desktop<a class="headerlink" href="#claude-desktop" title="Permanent link">&para;</a></h4>
+<p>Open <strong>Settings → Developer → Edit Config</strong> and add this entry to
+<code>claude_desktop_config.json</code>, keeping existing <code>mcpServers</code> entries:</p>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="p">{</span>
+</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-10-3"><a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a><span class="w">    </span><span class="nt">"anyvar-mcp-docker-dev"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-10-4"><a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a><span class="w">      </span><span class="nt">"command"</span><span class="p">:</span><span class="w"> </span><span class="s2">"docker"</span><span class="p">,</span>
+</span><span id="__span-10-5"><a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a><span class="w">      </span><span class="nt">"args"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+</span><span id="__span-10-6"><a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a><span class="w">        </span><span class="s2">"run"</span><span class="p">,</span><span class="w"> </span><span class="s2">"--rm"</span><span class="p">,</span><span class="w"> </span><span class="s2">"-i"</span><span class="p">,</span>
+</span><span id="__span-10-7"><a id="__codelineno-10-7" name="__codelineno-10-7" href="#__codelineno-10-7"></a><span class="w">        </span><span class="s2">"-e"</span><span class="p">,</span><span class="w"> </span><span class="s2">"ANYVAR_API_URL=http://host.docker.internal:8000"</span><span class="p">,</span>
+</span><span id="__span-10-8"><a id="__codelineno-10-8" name="__codelineno-10-8" href="#__codelineno-10-8"></a><span class="w">        </span><span class="s2">"anyvar-mcp:local"</span>
+</span><span id="__span-10-9"><a id="__codelineno-10-9" name="__codelineno-10-9" href="#__codelineno-10-9"></a><span class="w">      </span><span class="p">]</span>
+</span><span id="__span-10-10"><a id="__codelineno-10-10" name="__codelineno-10-10" href="#__codelineno-10-10"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-10-11"><a id="__codelineno-10-11" name="__codelineno-10-11" href="#__codelineno-10-11"></a><span class="w">  </span><span class="p">}</span>
+</span><span id="__span-10-12"><a id="__codelineno-10-12" name="__codelineno-10-12" href="#__codelineno-10-12"></a><span class="p">}</span>
+</span></code></pre></div>
+<p>Save the file, fully quit Claude Desktop, and reopen it.</p>
+<h4 id="try-source-changes">Try source changes<a class="headerlink" href="#try-source-changes" title="Permanent link">&para;</a></h4>
+<p>After source changes, rebuild the image:</p>
+<div class="language-shell highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>docker<span class="w"> </span>build<span class="w"> </span>--pull<span class="w"> </span>--tag<span class="w"> </span>anyvar-mcp:local<span class="w"> </span>.
+</span></code></pre></div>
+<p>Fully quit and reopen Claude Desktop, or exit and start a new Codex session, to
+start a container with the rebuilt image. Try the affected tools against your
+development AnyVar service.</p>
+<h3 id="develop-with-mcp-toolkit">Develop with MCP Toolkit<a class="headerlink" href="#develop-with-mcp-toolkit" title="Permanent link">&para;</a></h3>
+<p>Create a server definition that uses your local image:</p>
+<div class="language-shell highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>mkdir<span class="w"> </span>-p<span class="w"> </span><span class="s2">"</span><span class="nv">$HOME</span><span class="s2">/.docker/mcp/catalogs"</span>
+</span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a>sed<span class="w"> </span><span class="s1">'s|^image: .*|image: anyvar-mcp:local|'</span><span class="w"> </span>docker/anyvar-mcp.yaml<span class="w"> </span>&gt;<span class="w"> </span><span class="s2">"</span><span class="nv">$HOME</span><span class="s2">/.docker/mcp/catalogs/anyvar-mcp-local.yaml"</span>
+</span></code></pre></div>
+<p>Create a development profile and set your AnyVar URL:</p>
+<div class="language-shell highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>docker<span class="w"> </span>mcp<span class="w"> </span>profile<span class="w"> </span>create<span class="w"> </span>--id<span class="w"> </span>anyvar-mcp-docker-dev<span class="w"> </span>--name<span class="w"> </span>anyvar-mcp-docker-dev
+</span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a>docker<span class="w"> </span>mcp<span class="w"> </span>profile<span class="w"> </span>server<span class="w"> </span>add<span class="w"> </span>anyvar-mcp-docker-dev<span class="w"> </span>--server<span class="w"> </span><span class="s2">"file://</span><span class="nv">$HOME</span><span class="s2">/.docker/mcp/catalogs/anyvar-mcp-local.yaml"</span>
+</span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a>docker<span class="w"> </span>mcp<span class="w"> </span>profile<span class="w"> </span>config<span class="w"> </span>anyvar-mcp-docker-dev<span class="w"> </span>--set<span class="w"> </span>anyvar-mcp.api_url<span class="o">=</span>http://host.docker.internal:8000
+</span></code></pre></div>
+<div class="admonition tip">
+<p class="admonition-title">AnyVar URL</p>
+<p>This example uses <code>http://host.docker.internal:8000</code>. Replace it with your
+AnyVar API URL, which must be <a href="../docker/#choose-the-anyvar-url">reachable from the container</a>.</p>
+</div>
+<h4 id="codex-cli_1">Codex CLI<a class="headerlink" href="#codex-cli_1" title="Permanent link">&para;</a></h4>
+<p>Connect to the development profile:</p>
+<div class="language-shell highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>codex<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>anyvar-mcp-docker-dev<span class="w"> </span>--<span class="w"> </span>docker<span class="w"> </span>mcp<span class="w"> </span>gateway<span class="w"> </span>run<span class="w"> </span>--profile<span class="w"> </span>anyvar-mcp-docker-dev
+</span></code></pre></div>
+<h4 id="claude-desktop_1">Claude Desktop<a class="headerlink" href="#claude-desktop_1" title="Permanent link">&para;</a></h4>
+<p>Follow the <a href="../docker/#claude-desktop">Toolkit client setup</a>,
+using <code>anyvar-mcp-docker-dev</code> as the entry and profile name.</p>
+<h4 id="try-source-changes_1">Try source changes<a class="headerlink" href="#try-source-changes_1" title="Permanent link">&para;</a></h4>
+<p>After source changes, rebuild the image:</p>
+<div class="language-shell highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>docker<span class="w"> </span>build<span class="w"> </span>--pull<span class="w"> </span>--tag<span class="w"> </span>anyvar-mcp:local<span class="w"> </span>.
+</span></code></pre></div>
+<p>Restart the gateway by fully quitting and reopening Claude Desktop, or exiting
+and starting a new Codex session. Try the affected tools against your development
+AnyVar service.</p>
+<p>If you change the server definition, <a href="../docker/#change-toolkit-settings">import it again</a>
+using profile <code>anyvar-mcp-docker-dev</code> and file <code>~/.docker/mcp/catalogs/anyvar-mcp-local.yaml</code>.</p>
 <h2 id="documentation">Documentation<a class="headerlink" href="#documentation" title="Permanent link">&para;</a></h2>
 <p>Edit the Markdown files in <code>docs/</code>. Preview the site locally:</p>
-<div class="language-shell highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>zensical<span class="w"> </span>serve
+<div class="language-shell highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>zensical<span class="w"> </span>serve
 </span></code></pre></div>
 <p>Open <code>http://127.0.0.1:8001</code>.</p>
 <p>Build the site with the same strict checks used in CI:</p>
-<div class="language-shell highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>zensical<span class="w"> </span>build<span class="w"> </span>--clean<span class="w"> </span>--strict
+<div class="language-shell highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>zensical<span class="w"> </span>build<span class="w"> </span>--clean<span class="w"> </span>--strict
 </span></code></pre></div>
 <h2 id="open-a-pull-request">Open a pull request<a class="headerlink" href="#open-a-pull-request" title="Permanent link">&para;</a></h2>
 <p>Run the checks relevant to your changes, review the generated documentation, and
@@ -739,6 +1219,11 @@ automatically when the pull request merges. If the pull request is related to an
 issue but does not resolve it, use a non-closing reference such as <code>Refs #123</code>,
 where <code>123</code> is again the issue number, or link the issue through the pull
 request's GitHub interface instead.</p>
+<h2 id="container-release-publishing">Container release publishing<a class="headerlink" href="#container-release-publishing" title="Permanent link">&para;</a></h2>
+<p>GitHub Actions automatically builds and publishes container images to
+<code>ghcr.io/genomicmedlab/anyvar-mcp</code> when a GitHub release is published. See the
+<a href="https://github.com/GenomicMedLab/anyvar-mcp/blob/main/.github/workflows/docker-publish.yaml"><code>docker-publish.yaml</code> workflow</a>
+for details.</p>
 
 
 

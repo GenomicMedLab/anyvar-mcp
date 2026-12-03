@@ -10,13 +10,13 @@
       
       
       
-        <link rel="canonical" href="https://genomicmedlab.github.io/anyvar-mcp/latest/dependencies/">
+        <link rel="canonical" href="https://genomicmedlab.github.io/anyvar-mcp/latest/anyvar-service-setup/">
       
       
         <link rel="prev" href="../quickstart/">
       
       
-        <link rel="next" href="../configuration/">
+        <link rel="next" href="../python-setup/">
       
       
         
@@ -27,7 +27,7 @@
     
     
       
-        <title>Dependencies - AnyVar MCP Server</title>
+        <title>AnyVar service - AnyVar MCP Server</title>
       
     
     
@@ -120,7 +120,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Dependencies
+              AnyVar service
             
           </span>
         </div>
@@ -302,6 +302,54 @@
   
   
   
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Setup
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Setup
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+    
+  
+  
+  
     <li class="md-nav__item md-nav__item--active">
       
       
@@ -317,7 +365,7 @@
   <span class="md-ellipsis">
     
   
-  Dependencies
+  AnyVar service
 
     
   </span>
@@ -334,7 +382,7 @@
   <span class="md-ellipsis">
     
   
-  Dependencies
+  AnyVar service
 
     
   </span>
@@ -422,6 +470,69 @@
     </li>
   
 
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../python-setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Python
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../docker/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Docker
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
     
       
       
@@ -437,33 +548,7 @@
   <span class="md-ellipsis">
     
   
-  Configuration
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../connect/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-  Connect your AI agent
+  Configuration reference
 
     
   </span>
@@ -617,7 +702,10 @@
   
 
 
-<h1 id="dependencies">Dependencies<a class="headerlink" href="#dependencies" title="Permanent link">&para;</a></h1>
+<h1 id="anyvar-service-setup">AnyVar service setup<a class="headerlink" href="#anyvar-service-setup" title="Permanent link">&para;</a></h1>
+<p>Both Python and Docker installations of the MCP server connect to a separately
+running AnyVar HTTP API. If you already have an API URL, you can skip this page
+and continue with your chosen <a href="../quickstart/#choose-a-setup-route">Quickstart setup route</a>.</p>
 <h2 id="start-the-anyvar-http-api">Start the AnyVar HTTP API<a class="headerlink" href="#start-the-anyvar-http-api" title="Permanent link">&para;</a></h2>
 <p>The MCP server uses AnyVar's HTTP API to register and retrieve variants. Follow
 <a href="https://anyvar.readthedocs.io/en/latest/getting_started/index.html">AnyVar's setup instructions</a>

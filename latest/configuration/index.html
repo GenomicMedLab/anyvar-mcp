@@ -13,10 +13,10 @@
         <link rel="canonical" href="https://genomicmedlab.github.io/anyvar-mcp/latest/configuration/">
       
       
-        <link rel="prev" href="../dependencies/">
+        <link rel="prev" href="../docker/">
       
       
-        <link rel="next" href="../connect/">
+        <link rel="next" href="../contributing/">
       
       
         
@@ -27,7 +27,7 @@
     
     
       
-        <title>Configuration - AnyVar MCP Server</title>
+        <title>Configuration reference - AnyVar MCP Server</title>
       
     
     
@@ -120,7 +120,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Configuration
+              Configuration reference
             
           </span>
         </div>
@@ -300,15 +300,61 @@
   
   
   
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Setup
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Setup
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
     <li class="md-nav__item">
-      <a href="../dependencies/" class="md-nav__link">
+      <a href="../anyvar-service-setup/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-  Dependencies
+  AnyVar service
 
     
   </span>
@@ -316,6 +362,69 @@
   
 
       </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../python-setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Python
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../docker/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Docker
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
     </li>
   
 
@@ -343,7 +452,7 @@
   <span class="md-ellipsis">
     
   
-  Configuration
+  Configuration reference
 
     
   </span>
@@ -360,7 +469,7 @@
   <span class="md-ellipsis">
     
   
-  Configuration
+  Configuration reference
 
     
   </span>
@@ -438,38 +547,29 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Set configuration values">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#example-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Example settings
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
     </ul>
   
 </nav>
       
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../connect/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-  Connect your AI agent
-
-    
-  </span>
-  
-  
-
-      </a>
     </li>
   
 
@@ -593,6 +693,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Set configuration values">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#example-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Example settings
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
     </ul>
@@ -615,9 +732,10 @@
   
 
 
-<h1 id="configuration">Configuration<a class="headerlink" href="#configuration" title="Permanent link">&para;</a></h1>
-<p>Set these values through environment variables or a <code>.env</code> file. Environment
-variables take precedence. Omitted settings use the defaults below.</p>
+<h1 id="configuration-reference">Configuration reference<a class="headerlink" href="#configuration-reference" title="Permanent link">&para;</a></h1>
+<p>These settings apply to Python and Docker installations. Follow
+<a href="../quickstart/">Quickstart</a> for setup.</p>
+<p>Omitted settings use the defaults below.</p>
 <h2 id="anyvar-http-service-connection">AnyVar HTTP Service connection<a class="headerlink" href="#anyvar-http-service-connection" title="Permanent link">&para;</a></h2>
 <p>Choose the AnyVar service to contact and limit how long HTTP connections and
 response reads can wait.</p>
@@ -718,9 +836,19 @@ has its own budget, so these limits do not enforce a shared AnyVar service quota
 </table>
 <p>A request must fit within both rolling windows.</p>
 <h2 id="set-configuration-values">Set configuration values<a class="headerlink" href="#set-configuration-values" title="Permanent link">&para;</a></h2>
-<p>For Claude Desktop or Codex CLI, set environment variables in the agent's MCP
-configuration as shown in <a href="../connect/">Connect your AI agent</a>.</p>
-<p>If you use a <code>.env</code> file, place it in the MCP server process's working directory:</p>
+<p>Set values through environment variables or a <code>.env</code> file. Environment variables
+take precedence.</p>
+<p>Choose the instructions for your setup:</p>
+<ul>
+<li><a href="../python-setup/">Python</a>: Set environment variables in your agent's MCP configuration.</li>
+<li><a href="../docker/#configure-the-container">Direct Docker</a>: Pass <code>-e</code> arguments or an
+  <code>--env-file</code> to <code>docker run</code>.</li>
+<li><a href="../docker/#configure-the-server">MCP Toolkit</a>: Set <code>env</code> entries in the server
+  definition, then <a href="../docker/#change-toolkit-settings">import changes</a>.</li>
+</ul>
+<p>Restart the client connection after changing settings.</p>
+<h3 id="example-settings">Example settings<a class="headerlink" href="#example-settings" title="Permanent link">&para;</a></h3>
+<p>Use these values in a <code>.env</code> file or set them as environment variables.</p>
 <div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>ANYVAR_API_URL=http://localhost:8000
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>ANYVAR_API_TIMEOUT=10
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>ANYVAR_ENABLE_REGISTRATION=true
